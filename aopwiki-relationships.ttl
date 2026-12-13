@@ -19,6 +19,83 @@
  pav:createdBy        <https://github.com/h2020-sbd4nano/sbd-data-aopwiki> ;
  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
 
+<https://identifiers.org/aop.relationships/3898> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 3898"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/2469> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/2472> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/2469> rdfs:label "Decrease, 11β-Hydroxysteroid dehydrogenase type 1 reductase activity"@en .
+<https://identifiers.org/aop.events/2472> rdfs:label "Decrease, Glucocorticoid receptor transcriptional activity"@en .
+
+<https://identifiers.org/aop.relationships/3891> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 3891"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/2470> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/1392> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/2470> rdfs:label "Decrease, Adiponectin receptor 2 signaling"@en .
+<https://identifiers.org/aop.events/1392> rdfs:label "Increase, Oxidative Stress "@en .
+
+<https://identifiers.org/aop.relationships/3901> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 3901"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/2471> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/265> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/2471> rdfs:label "Agonism, Leptin receptor"@en .
+<https://identifiers.org/aop.events/265> rdfs:label "Increase, Hepatic stellate cell activation"@en .
+
+<https://identifiers.org/aop.relationships/3899> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 3899"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/2472> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/2474> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/2472> rdfs:label "Decrease, Glucocorticoid receptor transcriptional activity"@en .
+<https://identifiers.org/aop.events/2474> rdfs:label "Decrease, Period circadian regulator 1 expression"@en .
+
+<https://identifiers.org/aop.relationships/3897> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 3897"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/2473> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/265> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/2473> rdfs:label "Increase, Methionine adenosyltransferase 2A protein abundance"@en .
+<https://identifiers.org/aop.events/265> rdfs:label "Increase, Hepatic stellate cell activation"@en .
+
+<https://identifiers.org/aop.relationships/3900> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 3900"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/2474> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/265> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/2474> rdfs:label "Decrease, Period circadian regulator 1 expression"@en .
+<https://identifiers.org/aop.events/265> rdfs:label "Increase, Hepatic stellate cell activation"@en .
+
+<https://identifiers.org/aop.relationships/3895> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 3895"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/2475> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/1392> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/2475> rdfs:label "Decrease, Circulating fibroblast growth factor 21 level"@en .
+<https://identifiers.org/aop.events/1392> rdfs:label "Increase, Oxidative Stress "@en .
+
 <https://identifiers.org/aop.relationships/1857> a sbdbel:CausalAssertion ;
   rdfs:label "KER 1857"@en ;
   dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
@@ -369,7 +446,7 @@
   dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
 
 <https://identifiers.org/aop.events/1115> rdfs:label "Increase, Reactive oxygen species"@en .
-<https://identifiers.org/aop.events/233> rdfs:label "Decreased, PPAR-gamma activation"@en .
+<https://identifiers.org/aop.events/233> rdfs:label "Decrease, Peroxisome proliferator-activated receptor gamma activity"@en .
 
 <https://identifiers.org/aop.relationships/3505> a sbdbel:CausalAssertion ;
   rdfs:label "KER 3505"@en ;
@@ -513,6 +590,17 @@
 
 <https://identifiers.org/aop.events/1116> rdfs:label "Decreased, Triiodothyronine (T3) in tissues"@en .
 <https://identifiers.org/aop.events/1023> rdfs:label "Increased, Thyroid-stimulating hormone (TSH)"@en .
+
+<https://identifiers.org/aop.relationships/3893> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 3893"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/112> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/265> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/112> rdfs:label "Antagonism, Estrogen receptor"@en .
+<https://identifiers.org/aop.events/265> rdfs:label "Increase, Hepatic stellate cell activation"@en .
 
 <https://identifiers.org/aop.relationships/129> a sbdbel:CausalAssertion ;
   rdfs:label "KER 129"@en ;
@@ -788,17 +876,6 @@
 
 <https://identifiers.org/aop.events/122> rdfs:label "Increase, Glucocorticoid receptor activation"@en .
 <https://identifiers.org/aop.events/2245> rdfs:label "Altered Cell Differentiation Signaling"@en .
-
-<https://identifiers.org/aop.relationships/3738> a sbdbel:CausalAssertion ;
-  rdfs:label "KER 3738"@en ;
-  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:cause <https://identifiers.org/aop.events/122> ;
-  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:outcome <https://identifiers.org/aop.events/2119> ;
-  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
-
-<https://identifiers.org/aop.events/122> rdfs:label "Increase, Glucocorticoid receptor activation"@en .
-<https://identifiers.org/aop.events/2119> rdfs:label "Increase, Insulin resistance"@en .
 
 <https://identifiers.org/aop.relationships/1306> a sbdbel:CausalAssertion ;
   rdfs:label "KER 1306"@en ;
@@ -3704,6 +3781,17 @@
 <https://identifiers.org/aop.events/18> rdfs:label "Activation, AhR"@en .
 <https://identifiers.org/aop.events/54> rdfs:label "Up Regulation, CD36"@en .
 
+<https://identifiers.org/aop.relationships/3882> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 3882"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/18> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/1269> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/18> rdfs:label "Activation, AhR"@en .
+<https://identifiers.org/aop.events/1269> rdfs:label "Increase, COX-2 expression"@en .
+
 <https://identifiers.org/aop.relationships/3142> a sbdbel:CausalAssertion ;
   rdfs:label "KER 3142"@en ;
   dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
@@ -4848,6 +4936,17 @@
 <https://identifiers.org/aop.events/2199> rdfs:label "Increased, Expression of LXR activated genes"@en .
 <https://identifiers.org/aop.events/89> rdfs:label "Synthesis, De Novo Fatty Acid (FA)"@en .
 
+<https://identifiers.org/aop.relationships/3889> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 3889"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/2201> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/2420> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/2201> rdfs:label "Agonism, Retinoic acid receptor"@en .
+<https://identifiers.org/aop.events/2420> rdfs:label "Increased, Retinoic Acid Receptor Activation"@en .
+
 <https://identifiers.org/aop.relationships/3109> a sbdbel:CausalAssertion ;
   rdfs:label "KER 3109"@en ;
   dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
@@ -5398,6 +5497,17 @@
 <https://identifiers.org/aop.events/2329> rdfs:label "Sine oculis homeobox 1 gene expression, increased"@en .
 <https://identifiers.org/aop.events/2330> rdfs:label "Sine oculis homeobox 1 protein expression, increased"@en .
 
+<https://identifiers.org/aop.relationships/3896> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 3896"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/233> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/2473> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/233> rdfs:label "Decrease, Peroxisome proliferator-activated receptor gamma activity"@en .
+<https://identifiers.org/aop.events/2473> rdfs:label "Increase, Methionine adenosyltransferase 2A protein abundance"@en .
+
 <https://identifiers.org/aop.relationships/3563> a sbdbel:CausalAssertion ;
   rdfs:label "KER 3563"@en ;
   dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
@@ -5540,6 +5650,17 @@
 
 <https://identifiers.org/aop.events/2419> rdfs:label "Decreased, Retinoic Acid Receptor Activation"@en .
 <https://identifiers.org/aop.events/1882> rdfs:label "Disrupted, initiation of meiosis of oogonia in the ovary"@en .
+
+<https://identifiers.org/aop.relationships/3890> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 3890"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/2420> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/2202> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/2420> rdfs:label "Increased, Retinoic Acid Receptor Activation"@en .
+<https://identifiers.org/aop.events/2202> rdfs:label "Altered expression of cell cycle genes"@en .
 
 <https://identifiers.org/aop.relationships/3780> a sbdbel:CausalAssertion ;
   rdfs:label "KER 3780"@en ;
@@ -6718,17 +6839,6 @@
 <https://identifiers.org/aop.events/55> rdfs:label "Increase, Cell injury/death"@en .
 <https://identifiers.org/aop.events/188> rdfs:label "Neuroinflammation"@en .
 
-<https://identifiers.org/aop.relationships/67> a sbdbel:CausalAssertion ;
-  rdfs:label "KER 67"@en ;
-  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:cause <https://identifiers.org/aop.events/55> ;
-  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:outcome <https://identifiers.org/aop.events/134> ;
-  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
-
-<https://identifiers.org/aop.events/55> rdfs:label "Increase, Cell injury/death"@en .
-<https://identifiers.org/aop.events/134> rdfs:label "Increase, Kupffer cell activation"@en .
-
 <https://identifiers.org/aop.relationships/68> a sbdbel:CausalAssertion ;
   rdfs:label "KER 68"@en ;
   dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
@@ -7895,83 +8005,6 @@
 <https://identifiers.org/aop.events/1032> rdfs:label "Increased, secretion of local growth factors"@en .
 <https://identifiers.org/aop.events/1034> rdfs:label "Increased, IGF-1 (mouse)"@en .
 
-<https://identifiers.org/aop.relationships/1076> a sbdbel:CausalAssertion ;
-  rdfs:label "KER 1076"@en ;
-  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:cause <https://identifiers.org/aop.events/1033> ;
-  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:outcome <https://identifiers.org/aop.events/1035> ;
-  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
-
-<https://identifiers.org/aop.events/1033> rdfs:label "Increased, proliferation of mesenchymal cells"@en .
-<https://identifiers.org/aop.events/1035> rdfs:label "Increased, Firbrosarcoma"@en .
-
-<https://identifiers.org/aop.relationships/1077> a sbdbel:CausalAssertion ;
-  rdfs:label "KER 1077"@en ;
-  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:cause <https://identifiers.org/aop.events/1033> ;
-  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:outcome <https://identifiers.org/aop.events/1036> ;
-  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
-
-<https://identifiers.org/aop.events/1033> rdfs:label "Increased, proliferation of mesenchymal cells"@en .
-<https://identifiers.org/aop.events/1036> rdfs:label "Increased, liposarcoma"@en .
-
-<https://identifiers.org/aop.relationships/1078> a sbdbel:CausalAssertion ;
-  rdfs:label "KER 1078"@en ;
-  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:cause <https://identifiers.org/aop.events/1033> ;
-  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:outcome <https://identifiers.org/aop.events/1037> ;
-  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
-
-<https://identifiers.org/aop.events/1033> rdfs:label "Increased, proliferation of mesenchymal cells"@en .
-<https://identifiers.org/aop.events/1037> rdfs:label "Increased, hemagiosarcoma"@en .
-
-<https://identifiers.org/aop.relationships/1079> a sbdbel:CausalAssertion ;
-  rdfs:label "KER 1079"@en ;
-  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:cause <https://identifiers.org/aop.events/1038> ;
-  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:outcome <https://identifiers.org/aop.events/1039> ;
-  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
-
-<https://identifiers.org/aop.events/1038> rdfs:label "Activation, beta-2 adrenergic receptor"@en .
-<https://identifiers.org/aop.events/1039> rdfs:label "Increased activity, beta-2 adrenergic receptor"@en .
-
-<https://identifiers.org/aop.relationships/1080> a sbdbel:CausalAssertion ;
-  rdfs:label "KER 1080"@en ;
-  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:cause <https://identifiers.org/aop.events/1039> ;
-  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:outcome <https://identifiers.org/aop.events/1040> ;
-  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
-
-<https://identifiers.org/aop.events/1039> rdfs:label "Increased activity, beta-2 adrenergic receptor"@en .
-<https://identifiers.org/aop.events/1040> rdfs:label "relaxation, smooth muscle"@en .
-
-<https://identifiers.org/aop.relationships/1081> a sbdbel:CausalAssertion ;
-  rdfs:label "KER 1081"@en ;
-  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:cause <https://identifiers.org/aop.events/1040> ;
-  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:outcome <https://identifiers.org/aop.events/1042> ;
-  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
-
-<https://identifiers.org/aop.events/1040> rdfs:label "relaxation, smooth muscle"@en .
-<https://identifiers.org/aop.events/1042> rdfs:label "Proliferation/Clonal Expansion, smooth muscle"@en .
-
-<https://identifiers.org/aop.relationships/1082> a sbdbel:CausalAssertion ;
-  rdfs:label "KER 1082"@en ;
-  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:cause <https://identifiers.org/aop.events/1042> ;
-  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:outcome <https://identifiers.org/aop.events/1043> ;
-  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
-
-<https://identifiers.org/aop.events/1042> rdfs:label "Proliferation/Clonal Expansion, smooth muscle"@en .
-<https://identifiers.org/aop.events/1043> rdfs:label "Hypertrophy/hyperplasia, smooth muscle"@en .
-
 <https://identifiers.org/aop.relationships/2581> a sbdbel:CausalAssertion ;
   rdfs:label "KER 2581"@en ;
   dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
@@ -8476,17 +8509,6 @@
   dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
 
 <https://identifiers.org/aop.events/1305> rdfs:label "Increase, cytosolic fatty acid"@en .
-<https://identifiers.org/aop.events/459> rdfs:label "Increase, Liver steatosis"@en .
-
-<https://identifiers.org/aop.relationships/3735> a sbdbel:CausalAssertion ;
-  rdfs:label "KER 3735"@en ;
-  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:cause <https://identifiers.org/aop.events/1306> ;
-  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:outcome <https://identifiers.org/aop.events/459> ;
-  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
-
-<https://identifiers.org/aop.events/1306> rdfs:label "Increase, De novo lipogenesis"@en .
 <https://identifiers.org/aop.events/459> rdfs:label "Increase, Liver steatosis"@en .
 
 <https://identifiers.org/aop.relationships/3676> a sbdbel:CausalAssertion ;
@@ -9270,17 +9292,6 @@
 <https://identifiers.org/aop.events/1814> rdfs:label "benzoquinone imine and acylglucuronide metabolites"@en .
 <https://identifiers.org/aop.events/177> rdfs:label "Increase, Mitochondrial dysfunction"@en .
 
-<https://identifiers.org/aop.relationships/3737> a sbdbel:CausalAssertion ;
-  rdfs:label "KER 3737"@en ;
-  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:cause <https://identifiers.org/aop.events/1815> ;
-  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:outcome <https://identifiers.org/aop.events/55> ;
-  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
-
-<https://identifiers.org/aop.events/1815> rdfs:label "Increase, Endoplasmic reticulum stress"@en .
-<https://identifiers.org/aop.events/55> rdfs:label "Increase, Cell injury/death"@en .
-
 <https://identifiers.org/aop.relationships/2499> a sbdbel:CausalAssertion ;
   rdfs:label "KER 2499"@en ;
   dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
@@ -9478,6 +9489,17 @@
 
 <https://identifiers.org/aop.events/1883> rdfs:label "Decreased, size of the ovarian reserve"@en .
 <https://identifiers.org/aop.events/405> rdfs:label "disrupted, ovarian cycle"@en .
+
+<https://identifiers.org/aop.relationships/3886> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 3886"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/1892> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/948> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/1892> rdfs:label "increase, placental insufficiency"@en .
+<https://identifiers.org/aop.events/948> rdfs:label "reduced production, VEGF"@en .
 
 <https://identifiers.org/aop.relationships/2430> a sbdbel:CausalAssertion ;
   rdfs:label "KER 2430"@en ;
@@ -10128,6 +10150,17 @@
 <https://identifiers.org/aop.events/2295> rdfs:label "HCN Channel Inhibition"@en .
 <https://identifiers.org/aop.events/2296> rdfs:label "Reduced Pacemaker Activity in SA Node"@en .
 
+<https://identifiers.org/aop.relationships/3894> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 3894"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/231> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/2475> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/231> rdfs:label "Decrease, Peroxisome proliferator-activated receptor alpha activity"@en .
+<https://identifiers.org/aop.events/2475> rdfs:label "Decrease, Circulating fibroblast growth factor 21 level"@en .
+
 <https://identifiers.org/aop.relationships/3536> a sbdbel:CausalAssertion ;
   rdfs:label "KER 3536"@en ;
   dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
@@ -10259,50 +10292,6 @@
 
 <https://identifiers.org/aop.events/2388> rdfs:label "MIE-B: Photoactivation / photoproduct formation leading to ROS generation"@en .
 <https://identifiers.org/aop.events/2363> rdfs:label "Elevated mitochondrial ROS and dysfunction"@en .
-
-<https://identifiers.org/aop.relationships/3725> a sbdbel:CausalAssertion ;
-  rdfs:label "KER 3725"@en ;
-  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:cause <https://identifiers.org/aop.events/2405> ;
-  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:outcome <https://identifiers.org/aop.events/177> ;
-  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
-
-<https://identifiers.org/aop.events/2405> rdfs:label "Increase, Hepatocellular lipotoxicity"@en .
-<https://identifiers.org/aop.events/177> rdfs:label "Increase, Mitochondrial dysfunction"@en .
-
-<https://identifiers.org/aop.relationships/3745> a sbdbel:CausalAssertion ;
-  rdfs:label "KER 3745"@en ;
-  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:cause <https://identifiers.org/aop.events/2405> ;
-  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:outcome <https://identifiers.org/aop.events/1392> ;
-  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
-
-<https://identifiers.org/aop.events/2405> rdfs:label "Increase, Hepatocellular lipotoxicity"@en .
-<https://identifiers.org/aop.events/1392> rdfs:label "Increase, Oxidative Stress "@en .
-
-<https://identifiers.org/aop.relationships/3730> a sbdbel:CausalAssertion ;
-  rdfs:label "KER 3730"@en ;
-  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:cause <https://identifiers.org/aop.events/2406> ;
-  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:outcome <https://identifiers.org/aop.events/2407> ;
-  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
-
-<https://identifiers.org/aop.events/2406> rdfs:label "Increase, Regenerative nodule formation"@en .
-<https://identifiers.org/aop.events/2407> rdfs:label "Increase, Cirrhosis"@en .
-
-<https://identifiers.org/aop.relationships/3742> a sbdbel:CausalAssertion ;
-  rdfs:label "KER 3742"@en ;
-  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:cause <https://identifiers.org/aop.events/2412> ;
-  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:outcome <https://identifiers.org/aop.events/122> ;
-  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
-
-<https://identifiers.org/aop.events/2412> rdfs:label "Increase, Hepatic intracellular active glucocorticoids"@en .
-<https://identifiers.org/aop.events/122> rdfs:label "Increase, Glucocorticoid receptor activation"@en .
 
 <https://identifiers.org/aop.relationships/3788> a sbdbel:CausalAssertion ;
   rdfs:label "KER 3788"@en ;
@@ -10534,17 +10523,6 @@
 
 <https://identifiers.org/aop.events/462> rdfs:label "Up Regulation, SCD-1"@en .
 <https://identifiers.org/aop.events/291> rdfs:label "Accumulation, Triglyceride"@en .
-
-<https://identifiers.org/aop.relationships/3744> a sbdbel:CausalAssertion ;
-  rdfs:label "KER 3744"@en ;
-  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:cause <https://identifiers.org/aop.events/465> ;
-  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:outcome <https://identifiers.org/aop.events/459> ;
-  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
-
-<https://identifiers.org/aop.events/465> rdfs:label "Increased, Fatty acid influx"@en .
-<https://identifiers.org/aop.events/459> rdfs:label "Increase, Liver steatosis"@en .
 
 <https://identifiers.org/aop.relationships/520> a sbdbel:CausalAssertion ;
   rdfs:label "KER 520"@en ;
@@ -11019,6 +10997,28 @@
 <https://identifiers.org/aop.events/2446> rdfs:label "Increase, lipid accumulation"@en .
 <https://identifiers.org/aop.events/786> rdfs:label "Increase, Cytotoxicity (hepatocytes)"@en .
 
+<https://identifiers.org/aop.relationships/3887> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 3887"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/2466> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/233> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/2466> rdfs:label "Increase, Prostaglandin E2 concentration"@en .
+<https://identifiers.org/aop.events/233> rdfs:label "Decrease, Peroxisome proliferator-activated receptor gamma activity"@en .
+
+<https://identifiers.org/aop.relationships/3878> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 3878"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/2467> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/1501> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/2467> rdfs:label "Decreased, MMP"@en .
+<https://identifiers.org/aop.events/1501> rdfs:label "Increase, Extracellular matrix deposition"@en .
+
 <https://identifiers.org/aop.relationships/3653> a sbdbel:CausalAssertion ;
   rdfs:label "KER 3653"@en ;
   dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
@@ -11481,17 +11481,6 @@
 <https://identifiers.org/aop.events/122> rdfs:label "Increase, Glucocorticoid receptor activation"@en .
 <https://identifiers.org/aop.events/1834> rdfs:label "Decrease, Acyl-CoA dehydrogenases"@en .
 
-<https://identifiers.org/aop.relationships/3740> a sbdbel:CausalAssertion ;
-  rdfs:label "KER 3740"@en ;
-  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:cause <https://identifiers.org/aop.events/122> ;
-  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:outcome <https://identifiers.org/aop.events/1306> ;
-  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
-
-<https://identifiers.org/aop.events/122> rdfs:label "Increase, Glucocorticoid receptor activation"@en .
-<https://identifiers.org/aop.events/1306> rdfs:label "Increase, De novo lipogenesis"@en .
-
 <https://identifiers.org/aop.relationships/385> a sbdbel:CausalAssertion ;
   rdfs:label "KER 385"@en ;
   dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
@@ -11723,17 +11712,6 @@
 <https://identifiers.org/aop.events/1339> rdfs:label "Increase, intracellular calcium"@en .
 <https://identifiers.org/aop.events/1340> rdfs:label "Activate, calmodulin"@en .
 
-<https://identifiers.org/aop.relationships/3726> a sbdbel:CausalAssertion ;
-  rdfs:label "KER 3726"@en ;
-  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:cause <https://identifiers.org/aop.events/134> ;
-  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:outcome <https://identifiers.org/aop.events/1489> ;
-  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
-
-<https://identifiers.org/aop.events/134> rdfs:label "Increase, Kupffer cell activation"@en .
-<https://identifiers.org/aop.events/1489> rdfs:label "Increase, Steatohepatitis"@en .
-
 <https://identifiers.org/aop.relationships/1453> a sbdbel:CausalAssertion ;
   rdfs:label "KER 1453"@en ;
   dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
@@ -11832,6 +11810,17 @@
 
 <https://identifiers.org/aop.events/1388> rdfs:label "Dopamine release in the brain, decreased"@en .
 <https://identifiers.org/aop.events/1390> rdfs:label "Sexual behavior, decreased"@en .
+
+<https://identifiers.org/aop.relationships/3892> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 3892"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/1392> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/1271> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/1392> rdfs:label "Increase, Oxidative Stress "@en .
+<https://identifiers.org/aop.events/1271> rdfs:label "Increase, Transforming growth factor-beta signaling"@en .
 
 <https://identifiers.org/aop.relationships/3116> a sbdbel:CausalAssertion ;
   rdfs:label "KER 3116"@en ;
@@ -13571,17 +13560,6 @@
 <https://identifiers.org/aop.events/2119> rdfs:label "Increase, Insulin resistance"@en .
 <https://identifiers.org/aop.events/2145> rdfs:label "Metabolic syndrome"@en .
 
-<https://identifiers.org/aop.relationships/3721> a sbdbel:CausalAssertion ;
-  rdfs:label "KER 3721"@en ;
-  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:cause <https://identifiers.org/aop.events/2119> ;
-  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:outcome <https://identifiers.org/aop.events/2408> ;
-  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
-
-<https://identifiers.org/aop.events/2119> rdfs:label "Increase, Insulin resistance"@en .
-<https://identifiers.org/aop.events/2408> rdfs:label "Increase, Adipose lipolysis"@en .
-
 <https://identifiers.org/aop.relationships/2877> a sbdbel:CausalAssertion ;
   rdfs:label "KER 2877"@en ;
   dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
@@ -13854,7 +13832,7 @@
   sbdbel:outcome <https://identifiers.org/aop.events/1060> ;
   dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
 
-<https://identifiers.org/aop.events/233> rdfs:label "Decreased, PPAR-gamma activation"@en .
+<https://identifiers.org/aop.events/233> rdfs:label "Decrease, Peroxisome proliferator-activated receptor gamma activity"@en .
 <https://identifiers.org/aop.events/1060> rdfs:label "Alteration, lipid metabolism"@en .
 
 <https://identifiers.org/aop.relationships/260> a sbdbel:CausalAssertion ;
@@ -13865,7 +13843,7 @@
   sbdbel:outcome <https://identifiers.org/aop.events/140> ;
   dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
 
-<https://identifiers.org/aop.events/233> rdfs:label "Decreased, PPAR-gamma activation"@en .
+<https://identifiers.org/aop.events/233> rdfs:label "Decrease, Peroxisome proliferator-activated receptor gamma activity"@en .
 <https://identifiers.org/aop.events/140> rdfs:label "Decreased, HSD17B10 expression"@en .
 
 <https://identifiers.org/aop.relationships/3678> a sbdbel:CausalAssertion ;
@@ -14110,17 +14088,6 @@
 <https://identifiers.org/aop.events/309> rdfs:label "Reduction, Vitellogenin accumulation into oocytes and oocyte growth/development"@en .
 <https://identifiers.org/aop.events/1467> rdfs:label "Growth, reduction"@en .
 
-<https://identifiers.org/aop.relationships/3729> a sbdbel:CausalAssertion ;
-  rdfs:label "KER 3729"@en ;
-  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:cause <https://identifiers.org/aop.events/344> ;
-  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:outcome <https://identifiers.org/aop.events/2406> ;
-  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
-
-<https://identifiers.org/aop.events/344> rdfs:label "Increase, Liver fibrosis"@en .
-<https://identifiers.org/aop.events/2406> rdfs:label "Increase, Regenerative nodule formation"@en .
-
 <https://identifiers.org/aop.relationships/1069> a sbdbel:CausalAssertion ;
   rdfs:label "KER 1069"@en ;
   dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
@@ -14362,17 +14329,6 @@
 
 <https://identifiers.org/aop.events/459> rdfs:label "Increase, Liver steatosis"@en .
 <https://identifiers.org/aop.events/2019> rdfs:label "Non-alcoholic fatty liver disease"@en .
-
-<https://identifiers.org/aop.relationships/3724> a sbdbel:CausalAssertion ;
-  rdfs:label "KER 3724"@en ;
-  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:cause <https://identifiers.org/aop.events/459> ;
-  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:outcome <https://identifiers.org/aop.events/2405> ;
-  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
-
-<https://identifiers.org/aop.events/459> rdfs:label "Increase, Liver steatosis"@en .
-<https://identifiers.org/aop.events/2405> rdfs:label "Increase, Hepatocellular lipotoxicity"@en .
 
 <https://identifiers.org/aop.relationships/60> a sbdbel:CausalAssertion ;
   rdfs:label "KER 60"@en ;
@@ -14814,6 +14770,28 @@
 <https://identifiers.org/aop.events/948> rdfs:label "reduced production, VEGF"@en .
 <https://identifiers.org/aop.events/1891> rdfs:label "abnormal, placental vasculature morphology"@en .
 
+<https://identifiers.org/aop.relationships/3883> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 3883"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/948> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/1893> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/948> rdfs:label "reduced production, VEGF"@en .
+<https://identifiers.org/aop.events/1893> rdfs:label "increase, Preeclampsia"@en .
+
+<https://identifiers.org/aop.relationships/3888> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 3888"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/948> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/317> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/948> rdfs:label "reduced production, VEGF"@en .
+<https://identifiers.org/aop.events/317> rdfs:label "Altered, Cardiovascular development/function"@en .
+
 <https://identifiers.org/aop.relationships/2248> a sbdbel:CausalAssertion ;
   rdfs:label "KER 2248"@en ;
   dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
@@ -14924,6 +14902,50 @@
 <https://identifiers.org/aop.events/1032> rdfs:label "Increased, secretion of local growth factors"@en .
 <https://identifiers.org/aop.events/1089> rdfs:label "Increased, Cell Proliferation (mesothelium)"@en .
 
+<https://identifiers.org/aop.relationships/1076> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 1076"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/1033> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/1035> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/1033> rdfs:label "Increased, proliferation of mesenchymal cells"@en .
+<https://identifiers.org/aop.events/1035> rdfs:label "Increased, Firbrosarcoma"@en .
+
+<https://identifiers.org/aop.relationships/1077> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 1077"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/1033> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/1036> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/1033> rdfs:label "Increased, proliferation of mesenchymal cells"@en .
+<https://identifiers.org/aop.events/1036> rdfs:label "Increased, liposarcoma"@en .
+
+<https://identifiers.org/aop.relationships/1078> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 1078"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/1033> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/1037> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/1033> rdfs:label "Increased, proliferation of mesenchymal cells"@en .
+<https://identifiers.org/aop.events/1037> rdfs:label "Increased, hemagiosarcoma"@en .
+
+<https://identifiers.org/aop.relationships/1079> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 1079"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/1038> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/1039> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/1038> rdfs:label "Activation, beta-2 adrenergic receptor"@en .
+<https://identifiers.org/aop.events/1039> rdfs:label "Increased activity, beta-2 adrenergic receptor"@en .
+
 <https://identifiers.org/aop.relationships/3416> a sbdbel:CausalAssertion ;
   rdfs:label "KER 3416"@en ;
   dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
@@ -14934,6 +14956,39 @@
 
 <https://identifiers.org/aop.events/1038> rdfs:label "Activation, beta-2 adrenergic receptor"@en .
 <https://identifiers.org/aop.events/2284> rdfs:label " Increased Intracellular cAMP Levels"@en .
+
+<https://identifiers.org/aop.relationships/1080> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 1080"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/1039> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/1040> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/1039> rdfs:label "Increased activity, beta-2 adrenergic receptor"@en .
+<https://identifiers.org/aop.events/1040> rdfs:label "relaxation, smooth muscle"@en .
+
+<https://identifiers.org/aop.relationships/1081> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 1081"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/1040> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/1042> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/1040> rdfs:label "relaxation, smooth muscle"@en .
+<https://identifiers.org/aop.events/1042> rdfs:label "Proliferation/Clonal Expansion, smooth muscle"@en .
+
+<https://identifiers.org/aop.relationships/1082> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 1082"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/1042> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/1043> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/1042> rdfs:label "Proliferation/Clonal Expansion, smooth muscle"@en .
+<https://identifiers.org/aop.events/1043> rdfs:label "Hypertrophy/hyperplasia, smooth muscle"@en .
 
 <https://identifiers.org/aop.relationships/1083> a sbdbel:CausalAssertion ;
   rdfs:label "KER 1083"@en ;
@@ -16464,28 +16519,6 @@
 <https://identifiers.org/aop.events/1362> rdfs:label "Increased, hippocampal hyperdepolarization"@en .
 <https://identifiers.org/aop.events/1344> rdfs:label "Increased, seizure"@en .
 
-<https://identifiers.org/aop.relationships/3082> a sbdbel:CausalAssertion ;
-  rdfs:label "KER 3082"@en ;
-  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:cause <https://identifiers.org/aop.events/1363> ;
-  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:outcome <https://identifiers.org/aop.events/350> ;
-  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
-
-<https://identifiers.org/aop.events/1363> rdfs:label "Increased, epilepsy"@en .
-<https://identifiers.org/aop.events/350> rdfs:label "Increase, Mortality"@en .
-
-<https://identifiers.org/aop.relationships/1751> a sbdbel:CausalAssertion ;
-  rdfs:label "KER 1751"@en ;
-  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:cause <https://identifiers.org/aop.events/1365> ;
-  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:outcome <https://identifiers.org/aop.events/350> ;
-  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
-
-<https://identifiers.org/aop.events/1365> rdfs:label "Increase, Apoptosis"@en .
-<https://identifiers.org/aop.events/350> rdfs:label "Increase, Mortality"@en .
-
 <https://identifiers.org/aop.relationships/2619> a sbdbel:CausalAssertion ;
   rdfs:label "KER 2619"@en ;
   dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
@@ -17542,17 +17575,6 @@
 <https://identifiers.org/aop.events/1481> rdfs:label "Inhibition of mitochondrial DNA polymerase gamma (Pol gamma)"@en .
 <https://identifiers.org/aop.events/1482> rdfs:label "Depletion, mtDNA "@en .
 
-<https://identifiers.org/aop.relationships/3727> a sbdbel:CausalAssertion ;
-  rdfs:label "KER 3727"@en ;
-  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:cause <https://identifiers.org/aop.events/1489> ;
-  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:outcome <https://identifiers.org/aop.events/1271> ;
-  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
-
-<https://identifiers.org/aop.events/1489> rdfs:label "Increase, Steatohepatitis"@en .
-<https://identifiers.org/aop.events/1271> rdfs:label "Increase, Transforming growth factor-beta signaling"@en .
-
 <https://identifiers.org/aop.relationships/1692> a sbdbel:CausalAssertion ;
   rdfs:label "KER 1692"@en ;
   dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
@@ -18333,28 +18355,6 @@
 
 <https://identifiers.org/aop.events/1768> rdfs:label "Increase, Abnormal osmoregulation"@en .
 <https://identifiers.org/aop.events/1769> rdfs:label "Increase, Body fluid overload"@en .
-
-<https://identifiers.org/aop.relationships/2092> a sbdbel:CausalAssertion ;
-  rdfs:label "KER 2092"@en ;
-  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:cause <https://identifiers.org/aop.events/1769> ;
-  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:outcome <https://identifiers.org/aop.events/350> ;
-  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
-
-<https://identifiers.org/aop.events/1769> rdfs:label "Increase, Body fluid overload"@en .
-<https://identifiers.org/aop.events/350> rdfs:label "Increase, Mortality"@en .
-
-<https://identifiers.org/aop.relationships/2096> a sbdbel:CausalAssertion ;
-  rdfs:label "KER 2096"@en ;
-  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:cause <https://identifiers.org/aop.events/1771> ;
-  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:outcome <https://identifiers.org/aop.events/350> ;
-  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
-
-<https://identifiers.org/aop.events/1771> rdfs:label "Decrease, Adenosine triphosphate pool"@en .
-<https://identifiers.org/aop.events/350> rdfs:label "Increase, Mortality"@en .
 
 <https://identifiers.org/aop.relationships/2204> a sbdbel:CausalAssertion ;
   rdfs:label "KER 2204"@en ;
@@ -19532,17 +19532,6 @@
 
 <https://identifiers.org/aop.events/2049> rdfs:label "Increase, sex ratio (F/M)"@en .
 <https://identifiers.org/aop.events/2050> rdfs:label "Increase, developmental abnormalities"@en .
-
-<https://identifiers.org/aop.relationships/2743> a sbdbel:CausalAssertion ;
-  rdfs:label "KER 2743"@en ;
-  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:cause <https://identifiers.org/aop.events/2050> ;
-  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:outcome <https://identifiers.org/aop.events/350> ;
-  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
-
-<https://identifiers.org/aop.events/2050> rdfs:label "Increase, developmental abnormalities"@en .
-<https://identifiers.org/aop.events/350> rdfs:label "Increase, Mortality"@en .
 
 <https://identifiers.org/aop.relationships/2744> a sbdbel:CausalAssertion ;
   rdfs:label "KER 2744"@en ;
@@ -20751,7 +20740,7 @@
   sbdbel:outcome <https://identifiers.org/aop.events/140> ;
   dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
 
-<https://identifiers.org/aop.events/231> rdfs:label "Decreased, PPAR-alpha activation"@en .
+<https://identifiers.org/aop.events/231> rdfs:label "Decrease, Peroxisome proliferator-activated receptor alpha activity"@en .
 <https://identifiers.org/aop.events/140> rdfs:label "Decreased, HSD17B10 expression"@en .
 
 <https://identifiers.org/aop.relationships/3498> a sbdbel:CausalAssertion ;
@@ -21216,28 +21205,6 @@
 <https://identifiers.org/aop.events/2400> rdfs:label "Preputial epithelial morphogenesis, disrupted"@en .
 <https://identifiers.org/aop.events/2401> rdfs:label "Male preputial separation, failed/delayed"@en .
 
-<https://identifiers.org/aop.relationships/3736> a sbdbel:CausalAssertion ;
-  rdfs:label "KER 3736"@en ;
-  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:cause <https://identifiers.org/aop.events/2405> ;
-  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:outcome <https://identifiers.org/aop.events/1815> ;
-  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
-
-<https://identifiers.org/aop.events/2405> rdfs:label "Increase, Hepatocellular lipotoxicity"@en .
-<https://identifiers.org/aop.events/1815> rdfs:label "Increase, Endoplasmic reticulum stress"@en .
-
-<https://identifiers.org/aop.relationships/3741> a sbdbel:CausalAssertion ;
-  rdfs:label "KER 3741"@en ;
-  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:cause <https://identifiers.org/aop.events/2410> ;
-  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:outcome <https://identifiers.org/aop.events/2412> ;
-  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
-
-<https://identifiers.org/aop.events/2410> rdfs:label "Increase, 11β-Hydroxysteroid dehydrogenase type 1 activity "@en .
-<https://identifiers.org/aop.events/2412> rdfs:label "Increase, Hepatic intracellular active glucocorticoids"@en .
-
 <https://identifiers.org/aop.relationships/3775> a sbdbel:CausalAssertion ;
   rdfs:label "KER 3775"@en ;
   dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
@@ -21446,6 +21413,17 @@
 
 <https://identifiers.org/aop.events/310> rdfs:label "Alteration, Wnt pathway"@en .
 <https://identifiers.org/aop.events/240> rdfs:label "Feminisation or incomplete development, Primary and accessory male sex organs"@en .
+
+<https://identifiers.org/aop.relationships/3881> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 3881"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/317> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/1893> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/317> rdfs:label "Altered, Cardiovascular development/function"@en .
+<https://identifiers.org/aop.events/1893> rdfs:label "increase, Preeclampsia"@en .
 
 <https://identifiers.org/aop.relationships/2621> a sbdbel:CausalAssertion ;
   rdfs:label "KER 2621"@en ;
@@ -22019,6 +21997,28 @@
 <https://identifiers.org/aop.events/2449> rdfs:label "Brain amyloid-beta (Aβ) accumulation, increased"@en .
 <https://identifiers.org/aop.events/1943> rdfs:label "Hyperphosphorylation of Tau"@en .
 
+<https://identifiers.org/aop.relationships/3885> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 3885"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/2103> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/1892> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/2103> rdfs:label "Decreased trophoblast invasion/migration"@en .
+<https://identifiers.org/aop.events/1892> rdfs:label "increase, placental insufficiency"@en .
+
+<https://identifiers.org/aop.relationships/3873> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 3873"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/2464> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/2404> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/2464> rdfs:label "Increase, tubular epithelial cells exhibiting a failed-repair phenotype"@en .
+<https://identifiers.org/aop.events/2404> rdfs:label "Increase, kidney fibrosis"@en .
+
 <https://identifiers.org/aop.relationships/3627> a sbdbel:CausalAssertion ;
   rdfs:label "KER 3627"@en ;
   dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
@@ -22151,6 +22151,17 @@
 <https://identifiers.org/aop.events/1214> rdfs:label "Altered gene expression specific to CAR activation, Hepatocytes"@en .
 <https://identifiers.org/aop.events/716> rdfs:label "Increase, cell proliferation (hepatocytes)"@en .
 
+<https://identifiers.org/aop.relationships/3876> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 3876"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/1269> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/2466> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/1269> rdfs:label "Increase, COX-2 expression"@en .
+<https://identifiers.org/aop.events/2466> rdfs:label "Increase, Prostaglandin E2 concentration"@en .
+
 <https://identifiers.org/aop.relationships/3442> a sbdbel:CausalAssertion ;
   rdfs:label "KER 3442"@en ;
   dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
@@ -22227,6 +22238,17 @@
 
 <https://identifiers.org/aop.events/149> rdfs:label "Increase, Inflammation"@en .
 <https://identifiers.org/aop.events/357> rdfs:label "Cholestasis, Pathology"@en .
+
+<https://identifiers.org/aop.relationships/3879> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 3879"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/1501> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/2103> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/1501> rdfs:label "Increase, Extracellular matrix deposition"@en .
+<https://identifiers.org/aop.events/2103> rdfs:label "Decreased trophoblast invasion/migration"@en .
 
 <https://identifiers.org/aop.relationships/2791> a sbdbel:CausalAssertion ;
   rdfs:label "KER 2791"@en ;
@@ -22689,6 +22711,17 @@
 
 <https://identifiers.org/aop.events/2294> rdfs:label "Plasma estradiol, increased"@en .
 <https://identifiers.org/aop.events/2463> rdfs:label "Early vaginal opening"@en .
+
+<https://identifiers.org/aop.relationships/3877> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 3877"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/233> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/2467> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/233> rdfs:label "Decrease, Peroxisome proliferator-activated receptor gamma activity"@en .
+<https://identifiers.org/aop.events/2467> rdfs:label "Decreased, MMP"@en .
 
 <https://identifiers.org/aop.relationships/3450> a sbdbel:CausalAssertion ;
   rdfs:label "KER 3450"@en ;
@@ -23361,6 +23394,28 @@
 <https://identifiers.org/aop.events/1267> rdfs:label "Decrease, Ecdysis motor program activity"@en .
 <https://identifiers.org/aop.events/993> rdfs:label "Decrease, Abdominal muscle contraction"@en .
 
+<https://identifiers.org/aop.relationships/3082> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 3082"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/1363> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/350> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/1363> rdfs:label "Increased, epilepsy"@en .
+<https://identifiers.org/aop.events/350> rdfs:label "Increase, Mortality"@en .
+
+<https://identifiers.org/aop.relationships/1751> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 1751"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/1365> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/350> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/1365> rdfs:label "Increase, Apoptosis"@en .
+<https://identifiers.org/aop.events/350> rdfs:label "Increase, Mortality"@en .
+
 <https://identifiers.org/aop.relationships/2588> a sbdbel:CausalAssertion ;
   rdfs:label "KER 2588"@en ;
   dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
@@ -23625,6 +23680,17 @@
 <https://identifiers.org/aop.events/1762> rdfs:label "Urothelial cell injury/death"@en .
 <https://identifiers.org/aop.events/795> rdfs:label "Increase, Regenerative cell proliferation (urothelial cells)"@en .
 
+<https://identifiers.org/aop.relationships/2092> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 2092"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/1769> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/350> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/1769> rdfs:label "Increase, Body fluid overload"@en .
+<https://identifiers.org/aop.events/350> rdfs:label "Increase, Mortality"@en .
+
 <https://identifiers.org/aop.relationships/3613> a sbdbel:CausalAssertion ;
   rdfs:label "KER 3613"@en ;
   dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
@@ -23635,6 +23701,17 @@
 
 <https://identifiers.org/aop.events/1770> rdfs:label "Decrease, Mitochondrial membrane potential"@en .
 <https://identifiers.org/aop.events/40> rdfs:label "Mitochondrial ATP production, decreased"@en .
+
+<https://identifiers.org/aop.relationships/2096> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 2096"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/1771> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/350> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/1771> rdfs:label "Decrease, Adenosine triphosphate pool"@en .
+<https://identifiers.org/aop.events/350> rdfs:label "Increase, Mortality"@en .
 
 <https://identifiers.org/aop.relationships/2386> a sbdbel:CausalAssertion ;
   rdfs:label "KER 2386"@en ;
@@ -23800,6 +23877,17 @@
 
 <https://identifiers.org/aop.events/2045> rdfs:label "Increase, Alcohol dehydrogenase"@en .
 <https://identifiers.org/aop.events/748> rdfs:label "Increased, Estrogen receptor (ER) activity"@en .
+
+<https://identifiers.org/aop.relationships/2743> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 2743"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/2050> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/350> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/2050> rdfs:label "Increase, developmental abnormalities"@en .
+<https://identifiers.org/aop.events/350> rdfs:label "Increase, Mortality"@en .
 
 <https://identifiers.org/aop.relationships/2748> a sbdbel:CausalAssertion ;
   rdfs:label "KER 2748"@en ;
@@ -23998,17 +24086,6 @@
 
 <https://identifiers.org/aop.events/2383> rdfs:label "Increase, Hemopericardium"@en .
 <https://identifiers.org/aop.events/947> rdfs:label "Increase, Early Life Stage Mortality"@en .
-
-<https://identifiers.org/aop.relationships/3743> a sbdbel:CausalAssertion ;
-  rdfs:label "KER 3743"@en ;
-  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:cause <https://identifiers.org/aop.events/2408> ;
-  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
-  sbdbel:outcome <https://identifiers.org/aop.events/465> ;
-  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
-
-<https://identifiers.org/aop.events/2408> rdfs:label "Increase, Adipose lipolysis"@en .
-<https://identifiers.org/aop.events/465> rdfs:label "Increased, Fatty acid influx"@en .
 
 <https://identifiers.org/aop.relationships/3815> a sbdbel:CausalAssertion ;
   rdfs:label "KER 3815"@en ;
@@ -26253,4 +26330,15 @@
 
 <https://identifiers.org/aop.events/2449> rdfs:label "Brain amyloid-beta (Aβ) accumulation, increased"@en .
 <https://identifiers.org/aop.events/2450> rdfs:label "Cognitive Decline"@en .
+
+<https://identifiers.org/aop.relationships/3872> a sbdbel:CausalAssertion ;
+  rdfs:label "KER 3872"@en ;
+  dc:source <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:cause <https://identifiers.org/aop.events/2465> ;
+  sbdbel:relationship <https://h2020-sbd4nano.github.io/sbd-data-aopwiki/relationships/> ;
+  sbdbel:outcome <https://identifiers.org/aop.events/2464> ;
+  dcterms:license      <http://creativecommons.org/publicdomain/zero/1.0/> .
+
+<https://identifiers.org/aop.events/2465> rdfs:label "Increase, renal tubular epithelial cell injury"@en .
+<https://identifiers.org/aop.events/2464> rdfs:label "Increase, tubular epithelial cells exhibiting a failed-repair phenotype"@en .
 
